@@ -1,0 +1,4 @@
+Git Basics
+Repository stores project files
+Commit saves changes
+Push uploads commits to GitHub
