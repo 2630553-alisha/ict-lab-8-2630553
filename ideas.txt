@@ -1,0 +1,4 @@
+Project Ideas
+Create a simple website
+Practice HTML and CSS
+Learn more about GitHub
